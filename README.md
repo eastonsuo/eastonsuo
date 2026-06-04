@@ -46,9 +46,4 @@
 
 ## 📫 联系
 
-📧 pumpkinday2012@gmail.com
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=eastonsuo&show_icons=true&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eastonsuo&layout=compact&hide_border=true" height="150"/>
-</p>
+📧 pumpkinday2012@gmail.com · 📦 [pypi.org/user/eastonsuo](https://pypi.org/user/eastonsuo)
