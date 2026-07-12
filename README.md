@@ -11,16 +11,36 @@
 
 ---
 
-## 🔧 开源项目
+## 🤖 Agent Projects
 
-- **[another-atom](https://github.com/eastonsuo/another-atom)** — Atoms-inspired 的 Agentic App Builder：把自然语言产品想法转化为可评审、迭代、版本化与发布的 Web 原型。当前已实现可运行的 V1 纵向切片。
-- **[relay](https://github.com/eastonsuo/relay)** — Human Context Switcher：原生 macOS 人类上下文切换器。在 AI 后台执行或任务阻塞时，用轻量目标 Tab 保存现场、切换目标，并一键回到 Obsidian、iTerm2 等工作软件。
-- **[nanoagent](https://github.com/eastonsuo/nanoagent)** — harness-first 的单 agent 框架：核心循环约 30 行、易读、真能用。核心原则 **Stable Core + Pluggable Strategy**——核心稳定，上下文 / 权限 / 熔断等 harness 能力经 Hook 注入、可插拔。
-- **Claude Code 工具集** — 围绕 Claude Code 的一组开源工具与 skill：
-  - [claude-code-statusline-usage](https://github.com/eastonsuo/claude-code-statusline-usage) — 实时用量 statusline（context % / 成本 / diff / api time），走官方扩展点、免改 app
-  - [claude-skill-repo-deep-dive](https://github.com/eastonsuo/claude-skill-repo-deep-dive) — GitHub 仓库端到端深度调研，产出 claim 级机器可读报告
-  - [claude-tech-writing](https://github.com/eastonsuo/claude-tech-writing) — 以 mermaid 图为核心的技术写作 skill（带 Python linter）
-  - [claude-desktop-usage](https://github.com/eastonsuo/claude-desktop-usage) — macOS 用量悬浮挂件
+### [Another Atom](https://github.com/eastonsuo/another-atom) — 多智能体 AI 软件工作台
+
+> 面向自然语言编程场景，把模糊的产品想法转化为可评审、可运行、可持续迭代、可版本恢复和可发布的软件项目。
+
+由 Lead 理解需求并组织产品、架构、开发和复核智能体协作，Project 工作区统一承载代码、预览、文件、版本与发布，使用户可以围绕当前页面、代码、错误和历史版本持续开发，而不是反复生成一次性结果。
+
+### [nanoagent](https://github.com/eastonsuo/nanoagent) — 轻量单智能体框架
+
+> 以最小 ReAct 循环为稳定内核，通过分层和契约，把智能体的不确定性转化为可逐步叠加的工程约束。
+
+核心循环只负责模型推理、工具调用和结果回填；模型、工具与记忆通过契约接入，上下文、权限、熔断、停止和恢复等 harness 能力通过 Hook 注入，使核心保持稳定、可读、可验证，策略可以独立演进。
+
+## 🧭 Human Context
+
+### [Relay](https://github.com/eastonsuo/relay) — Human Context Switcher
+
+> AI 并行执行，人类无损切换。
+
+原生 macOS 人类上下文切换器，用轻量 Tab 保存不同目标的工作现场，在 AI 后台执行或任务暂时阻塞时快速切换，并关联 Obsidian、iTerm2 等工作软件；进一步通过 AI 完成提醒、多端同步和窗口感知，让人可以像切换线程一样切换工作上下文。
+
+## 🧰 Claude Code 工具集
+
+围绕 Claude Code 的一组开源工具与 skill：
+
+- [claude-code-statusline-usage](https://github.com/eastonsuo/claude-code-statusline-usage) — 实时用量 statusline（context % / 成本 / diff / api time），走官方扩展点、免改 app
+- [claude-skill-repo-deep-dive](https://github.com/eastonsuo/claude-skill-repo-deep-dive) — GitHub 仓库端到端深度调研，产出 claim 级机器可读报告
+- [claude-tech-writing](https://github.com/eastonsuo/claude-tech-writing) — 以 mermaid 图为核心的技术写作 skill（带 Python linter）
+- [claude-desktop-usage](https://github.com/eastonsuo/claude-desktop-usage) — macOS 用量悬浮挂件
 
 ## 💼 核心工作 · 企业级 RAG / GraphRAG 知识检索引擎
 
