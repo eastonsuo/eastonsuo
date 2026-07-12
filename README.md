@@ -14,6 +14,7 @@
 ## 🔧 开源项目
 
 - **[another-atom](https://github.com/eastonsuo/another-atom)** — Atoms-inspired 的 Agentic App Builder：把自然语言产品想法转化为可评审、迭代、版本化与发布的 Web 原型。当前已实现可运行的 V1 纵向切片。
+- **[relay](https://github.com/eastonsuo/relay)** — Human Context Switcher：原生 macOS 人类上下文切换器。在 AI 后台执行或任务阻塞时，用轻量目标 Tab 保存现场、切换目标，并一键回到 Obsidian、iTerm2 等工作软件。
 - **[nanoagent](https://github.com/eastonsuo/nanoagent)** — harness-first 的单 agent 框架：核心循环约 30 行、易读、真能用。核心原则 **Stable Core + Pluggable Strategy**——核心稳定，上下文 / 权限 / 熔断等 harness 能力经 Hook 注入、可插拔。
 - **Claude Code 工具集** — 围绕 Claude Code 的一组开源工具与 skill：
   - [claude-code-statusline-usage](https://github.com/eastonsuo/claude-code-statusline-usage) — 实时用量 statusline（context % / 成本 / diff / api time），走官方扩展点、免改 app
