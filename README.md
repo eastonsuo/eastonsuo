@@ -15,6 +15,8 @@
 
 ### [Another Atom](https://github.com/eastonsuo/another-atom) — 多智能体 AI 软件工作台
 
+**在线试用：** [public-another-atom-production.up.railway.app](https://public-another-atom-production.up.railway.app/)
+
 > 面向自然语言编程场景，把模糊的产品想法转化为可评审、可运行、可持续迭代、可版本恢复和可发布的软件项目。
 
 由 Lead 理解需求并组织产品、架构、开发和复核智能体协作，Project 工作区统一承载代码、预览、文件、版本与发布，使用户可以围绕当前页面、代码、错误和历史版本持续开发，而不是反复生成一次性结果。
